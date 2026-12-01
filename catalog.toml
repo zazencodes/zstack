@@ -135,6 +135,18 @@ requires = []
 guide = "extensions/snippets.md"
 
 [[extensions]]
+id = "aicommit"
+name = "aicommit"
+repo = "zazencodes/zstack"
+status = "available"
+platforms = ["macos", "linux"]
+pitch = "Ask Codex to stage, commit and push your changes, then review the new commits in your terminal."
+say_yes_if = "You want to hand off Git commits from the command line."
+needs = ["Git", "Bash", "Codex CLI signed in with access to gpt-6-luna", "uv with Python 3.10 or later", "fzf and less for interactive review"]
+requires = []
+guide = "extensions/aicommit.md"
+
+[[extensions]]
 id = "koyomi"
 name = "Koyomi"
 repo = "zazencodes/koyomi"

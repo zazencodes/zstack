@@ -4,7 +4,7 @@
 
 - Asked to set up, configure, update or check zstack for someone? Read `.agents/skills/zstack/SKILL.md` and follow it. The rest of this file is for changing the hub itself.
 - Write `zstack`, all lowercase.
-- Other repositories are read-only from here. Each skill and extension changes in its own repository.
+- Other repositories are read-only from here. Bundled tools live under `tools/`. External skills and extensions change in their own repositories.
 - Do not commit, push or tag unless the user asks.
 
 ## Layout
@@ -12,6 +12,7 @@
 - `README.md`: the page people land on, with the install prompt, the integration diagram and the extension and skill tables.
 - `catalog.toml`: every skill and extension setup can offer. The zstack skill reads it.
 - `.agents/skills/zstack/`: the setup skill, with `references/apply.md` and `references/stack-file.md`. `.claude/skills` links to `.agents/skills`, so Codex and Claude Code both load it in this checkout.
+- `tools/aicommit/`: the bundled Git commit launcher, its helper and fixture tests.
 - `extensions/<id>.md`: one guide per extension.
 - `docs/assets/tools.html` and `tools.png`: the integration diagram. Read `docs/diagram.md` before changing it.
 - `.agents/`: apart from `skills/`, local working notes, ignored by Git. `.agents/backlog.md` holds ideas, open questions and unfinished work Alex has raised. When he mentions something to look into later, add it there; when an item is done, delete it.

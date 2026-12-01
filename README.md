@@ -28,7 +28,7 @@ What happens next:
 
 ## How the tools work together
 
-<img src="docs/assets/tools.png" alt="How my tools work together: Snippets, Agent Plane, precise//en, Swipe List and Koyomi around an agent session" width="100%">
+<img src="docs/assets/tools.png" alt="Snippets inserts prompts, aicommit starts Codex for Git work, and Agent Plane tracks sessions. precise//en uses prompt hooks. Koyomi runs the Swipe List worker." width="100%">
 
 ## Extensions
 
@@ -36,6 +36,7 @@ What happens next:
 | --- | --- |
 | [Agent Plane](https://github.com/zazencodes/tmux-agent-plane) | Find and steer my coding agents in tmux. |
 | [Snippets](https://github.com/zazencodes/snippets) | Insert instructions I reuse into an agent prompt. |
+| [aicommit](tools/aicommit) | Have Codex stage, commit and push my changes, then review each diff in the terminal. |
 | [Koyomi](https://github.com/zazencodes/koyomi) | Schedule jobs on the machine that should run them. |
 | [precise//en](https://github.com/zazencodes/precise-en) | Learn a more precise word from something I wrote in a prompt. |
 | [Swipe List](https://github.com/zazencodes/swipe-list) | Save design references and find them again through my agent. |
