@@ -4,6 +4,10 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+### Added
+
+- Added [aicmd](extensions/aicmd.md) as an optional extension for turning plain English into shell commands.
+
 ## [0.3.0] - 2026-12-01
 
 ### Added

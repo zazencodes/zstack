@@ -135,6 +135,18 @@ requires = []
 guide = "extensions/snippets.md"
 
 [[extensions]]
+id = "aicmd"
+name = "aicmd"
+repo = "zazencodes/aicmd"
+status = "available"
+platforms = ["macos", "linux"]
+pitch = "Describe a shell command in plain English and review it in your terminal before running it."
+say_yes_if = "You know what you want to do in the shell but often look up the syntax."
+needs = ["Intel/AMD 64-bit or ARM64", "A supported API key, signed-in agent CLI or local model server"]
+requires = []
+guide = "extensions/aicmd.md"
+
+[[extensions]]
 id = "aicommit"
 name = "aicommit"
 repo = "zazencodes/zstack"
