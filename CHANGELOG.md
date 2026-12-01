@@ -4,6 +4,8 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-01
+
 ### Added
 
 - Added [aicommit](extensions/aicommit.md) as an optional extension for committing and pushing changes with Codex and reviewing the resulting diffs.
