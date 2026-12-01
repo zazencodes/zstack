@@ -7,6 +7,11 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 ### Added
 
 - Added [aicmd](extensions/aicmd.md) as an optional extension for turning plain English into shell commands.
+- Added [Neovim Notebooks](extensions/neovim-notebooks.md) for editing and running Jupyter notebooks in the terminal.
+
+### Changed
+
+- The README and setup menu group Agent Plane, Snippets, aicmd, aicommit and Neovim Notebooks under Developer tools.
 
 ## [0.3.0] - 2026-12-01
 

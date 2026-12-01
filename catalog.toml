@@ -113,6 +113,7 @@ needs = []
 [[extensions]]
 id = "agent-plane"
 name = "Agent Plane"
+category = "Developer tools"
 repo = "zazencodes/tmux-agent-plane"
 status = "available"
 platforms = ["macos", "linux"]
@@ -125,6 +126,7 @@ guide = "extensions/agent-plane.md"
 [[extensions]]
 id = "snippets"
 name = "Snippets"
+category = "Developer tools"
 repo = "zazencodes/snippets"
 status = "available"
 platforms = ["macos", "linux"]
@@ -137,6 +139,7 @@ guide = "extensions/snippets.md"
 [[extensions]]
 id = "aicmd"
 name = "aicmd"
+category = "Developer tools"
 repo = "zazencodes/aicmd"
 status = "available"
 platforms = ["macos", "linux"]
@@ -149,6 +152,7 @@ guide = "extensions/aicmd.md"
 [[extensions]]
 id = "aicommit"
 name = "aicommit"
+category = "Developer tools"
 repo = "zazencodes/zstack"
 status = "available"
 platforms = ["macos", "linux"]
@@ -157,6 +161,19 @@ say_yes_if = "You want to hand off Git commits from the command line."
 needs = ["Git", "Bash", "Codex CLI signed in with access to gpt-6-luna", "uv with Python 3.10 or later", "fzf and less for interactive review"]
 requires = []
 guide = "extensions/aicommit.md"
+
+[[extensions]]
+id = "neovim-notebooks"
+name = "Neovim Notebooks"
+category = "Developer tools"
+repo = "zazencodes/neovim-notebooks"
+status = "available"
+platforms = ["macos", "linux"]
+pitch = "Edit Jupyter notebook cells with your Neovim config and run them in the terminal."
+say_yes_if = "You work in Jupyter notebooks and want your usual Vim motions and plugins."
+needs = ["Rust and Cargo", "Neovim 0.12 or newer", "A Jupyter kernel (ipykernel for Python)", "tmux 3.3 or newer if running inside tmux"]
+requires = []
+guide = "extensions/neovim-notebooks.md"
 
 [[extensions]]
 id = "koyomi"

@@ -28,9 +28,11 @@ What happens next:
 
 ## How the tools work together
 
-<img src="docs/assets/tools.png" alt="aicmd drafts shell commands, Snippets inserts prompts, aicommit starts Codex for Git work, and Agent Plane tracks sessions. precise//en uses prompt hooks. Koyomi runs the Swipe List worker." width="100%">
+<img src="docs/assets/tools.png" alt="aicmd drafts shell commands, Snippets inserts prompts, aicommit starts Codex for Git work, and Agent Plane tracks sessions. precise//en uses prompt hooks. Koyomi runs the Swipe List worker. Neovim Notebooks runs cells on a Jupyter kernel." width="100%">
 
 ## Extensions
+
+### Developer tools
 
 | Extension | What I use it for |
 | --- | --- |
@@ -38,6 +40,12 @@ What happens next:
 | [Snippets](https://github.com/zazencodes/snippets) | Insert instructions I reuse into an agent prompt. |
 | [aicmd](https://github.com/zazencodes/aicmd) | Turn a plain-English request into a shell command I can edit and run. |
 | [aicommit](tools/aicommit) | Have Codex stage, commit and push my changes, then review each diff in the terminal. |
+| [Neovim Notebooks](https://github.com/zazencodes/neovim-notebooks) | Edit Jupyter cells with my Neovim config and run them in the terminal. |
+
+### Other extensions
+
+| Extension | What I use it for |
+| --- | --- |
 | [Koyomi](https://github.com/zazencodes/koyomi) | Schedule jobs on the machine that should run them. |
 | [precise//en](https://github.com/zazencodes/precise-en) | Learn a more precise word from something I wrote in a prompt. |
 | [Swipe List](https://github.com/zazencodes/swipe-list) | Save design references and find them again through my agent. |
