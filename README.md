@@ -9,6 +9,8 @@
 
 I’m Alex. This is the stack I use to make videos and run ZazenCodes with coding agents.
 
+For the Ghostty, tmux and Neovim settings I use with these tools, see [my dotfiles](https://github.com/zazencodes/dotfiles/tree/year/2027).
+
 ## Install zstack
 
 Paste this into Claude Code, Codex or your coding agent of choice.

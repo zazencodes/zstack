@@ -6,6 +6,8 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 
 ### Added
 
+- Linked Alex’s dotfiles in the README as a reference for his terminal and editor setup.
+
 - Added [aicmd](extensions/aicmd.md) as an optional extension for turning plain English into shell commands.
 - Added [Neovim Notebooks](extensions/neovim-notebooks.md) for editing and running Jupyter notebooks in the terminal.
 
