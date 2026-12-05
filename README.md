@@ -69,7 +69,7 @@ From a terminal, run `npx skills@latest add zazencodes/skills --skill tldr`, sub
 | [`ascii-viz`](https://github.com/zazencodes/skills/tree/main/skills/ascii-viz) | Answers with ASCII diagrams and charts where they help. |
 | [`codex-image-gen`](https://github.com/zazencodes/skills/tree/main/skills/codex-image-gen) | Generates and edits images using your ChatGPT login. |
 | [`diagram-viz`](https://github.com/zazencodes/skills/tree/main/skills/diagram-viz) | Draws diagrams and timelines as images in the ZazenCodes style. |
-| [`gemini-web-research`](https://github.com/zazencodes/skills/tree/main/skills/gemini-web-research) | Runs parallel Gemini research jobs and verifies their findings. |
+| [`gemini-research-swarm`](https://github.com/zazencodes/skills/tree/main/skills/gemini-research-swarm) | Runs a Gemini research swarm and checks every quote it cites. |
 | [`git-commit-conventions`](https://github.com/zazencodes/skills/tree/main/skills/git-commit-conventions) | Makes focused commits with short messages and your git authorship. |
 | [`humanizer-tryhard`](https://github.com/zazencodes/skills/tree/main/skills/humanizer-tryhard) | Revises prose in repeated editorial passes until it stops sounding generated. |
 | [`init-agents-md`](https://github.com/zazencodes/skills/tree/main/skills/init-agents-md) | Writes a lean, repo-specific `AGENTS.md` and links `CLAUDE.md` to it. |

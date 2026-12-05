@@ -69,12 +69,12 @@ starter = false
 needs = ["Codex CLI, signed in with ChatGPT"]
 
 [[skills]]
-id = "gemini-web-research"
+id = "gemini-research-swarm"
 repo = "zazencodes/skills"
-path = "skills/gemini-web-research"
-pitch = "Runs parallel Gemini research jobs and verifies their findings."
+path = "skills/gemini-research-swarm"
+pitch = "Runs a Gemini research swarm and checks every quote it cites."
 starter = false
-needs = ["Gemini CLI or Antigravity, signed in"]
+needs = ["Antigravity CLI, signed in", "tmux with Agent Plane"]
 
 [[skills]]
 id = "terminal-explainer"

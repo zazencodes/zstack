@@ -14,6 +14,7 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 ### Changed
 
 - The README and setup menu group Agent Plane, Snippets, aicmd, aicommit and Neovim Notebooks under Developer tools.
+- Renamed the `gemini-web-research` skill to [`gemini-research-swarm`](https://github.com/zazencodes/skills/tree/main/skills/gemini-research-swarm). It now runs as an Antigravity swarm in tmux and needs the Antigravity CLI and Agent Plane.
 
 ## [0.3.0] - 2026-12-01
 
