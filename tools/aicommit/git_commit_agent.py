@@ -5,6 +5,7 @@
 # ///
 """A scrollback-friendly presentation of Codex's JSONL event stream."""
 
+import hashlib
 import json
 import io
 import os
@@ -82,6 +83,27 @@ def git(repo, *args, input=None):
     if result.returncode:
         raise RuntimeError(clean(result.stderr.strip()))
     return result.stdout
+
+
+def fingerprint(path):
+    if path.is_symlink():
+        return "link", os.readlink(path)
+    if path.is_file():
+        with path.open("rb") as file:
+            digest = hashlib.sha256()
+            while chunk := file.read(1024 * 1024):
+                digest.update(chunk)
+        return "file", digest.hexdigest()
+    return None  # Deleted files, submodules and nested repositories.
+
+
+def working_files(root, known=()):
+    listed = git(root, "ls-files", "-z", "--cached", "--others", "--exclude-standard").split("\0")
+    return {path: fingerprint(root / path) for path in {*listed, *known} if path}
+
+
+def changed_files(before, after):
+    return sorted(path for path in after if before.get(path) != after[path])
 
 
 @dataclass
@@ -383,6 +405,7 @@ def run(prompt):
     process = None
     code = 1
     baseline = None
+    files = None
     interactive = sys.stdin.isatty() and sys.stdout.isatty()
     try:
         if interactive:
@@ -391,6 +414,8 @@ def run(prompt):
                     raise RuntimeError(f"{program} is required for interactive commit review")
         # Exclude pre-existing branches, tags, detached HEAD and reflog history.
         baseline = git(display.repo, "rev-list", "--all", "--reflog", "--no-walk").splitlines()
+        root = Path(git(display.repo, "rev-parse", "--show-toplevel").rstrip("\n"))
+        files = working_files(root)
         with log, Live(console=console, transient=True, refresh_per_second=10) as live:
             process = subprocess.Popen(
                 ["codex", "exec", "--json", "--cd", str(Path.cwd()),
@@ -433,6 +458,16 @@ def run(prompt):
         if process is not None:
             stop_process(process)
         log.close()
+    if files is not None:
+        try:
+            changed = changed_files(files, working_files(root, files))
+        except (OSError, RuntimeError) as error:
+            display.failed = True
+            display.notice(f"Could not check the working files: {error}", fatal=True)
+        else:
+            if changed:
+                display.failed = True
+                display.notice("Working files changed during this run. Check them before continuing:\n" + "\n".join(f"  {path}" for path in changed), fatal=True)
     commits = []
     if baseline is not None:
         try:

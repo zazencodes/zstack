@@ -2,7 +2,7 @@
 
 ## What you get
 
-Run `aicommit` in a Git working tree to ask Codex to stage, commit and push your changes. It runs with sandboxing and approval prompts disabled. You can append instructions to the command. After the run, the terminal shows each new commit and its file statistics. Press Enter on a commit to read its diff.
+Run `aicommit` in a Git working tree to ask Codex to stage, commit and push your changes. It runs with sandboxing and approval prompts disabled. You can append instructions to the command. After the run, the terminal shows each new commit and its file statistics. Press Enter on a commit to read its diff. If any working file changed during the run, aicommit lists it and exits with an error.
 
 ## Requirements
 

@@ -65,6 +65,38 @@ print('{"type":"turn.completed"}')
         self.assertIn(self.git("rev-parse", "--short", "HEAD"), result.stdout)
         self.assertIn("example.txt", result.stdout)
 
+    def test_changed_working_files_fail_the_run(self):
+        for name in ("edited.txt", "deleted.txt", "kept.txt"):
+            (self.repo / name).write_text("committed\n")
+        self.git("add", ".")
+        self.git("commit", "-qm", "Start")
+        (self.repo / "edited.txt").write_text("my unsaved work\n")
+        result = self.launch(
+            """import pathlib, subprocess
+subprocess.run(["git", "restore", "edited.txt"], check=True)
+pathlib.Path("deleted.txt").unlink()
+print('{"type":"turn.completed"}')
+"""
+        )
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertIn("Working files changed during this run", result.stdout)
+        self.assertIn("edited.txt", result.stdout)
+        self.assertIn("deleted.txt", result.stdout)
+        self.assertNotIn("kept.txt", result.stdout)
+
+    def test_committing_a_deletion_passes(self):
+        (self.repo / "old.txt").write_text("old\n")
+        self.git("add", ".")
+        self.git("commit", "-qm", "Start")
+        (self.repo / "old.txt").unlink()
+        result = self.launch(
+            """import subprocess
+subprocess.run(["git", "commit", "-qam", "Remove old"], check=True)
+print('{"type":"turn.completed"}')
+"""
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
     def test_failed_run_preserves_error(self):
         result = self.launch("import sys\nprint('Push failed', file=sys.stderr)\nsys.exit(7)")
         self.assertEqual(result.returncode, 7)

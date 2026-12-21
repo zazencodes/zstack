@@ -1,6 +1,6 @@
 # aicommit
 
-Run `aicommit` in a Git working tree to have Codex stage, commit and push changes. Append instructions to customize a run, for example `aicommit "Split the code and documentation into separate commits."` Codex runs with approval prompts and sandboxing disabled. Afterward, select a new commit to review its diff.
+Run `aicommit` in a Git working tree to have Codex stage, commit and push changes. Append instructions to customize a run, for example `aicommit "Split the code and documentation into separate commits."` Codex runs with approval prompts and sandboxing disabled. If any working file changes during the run, aicommit lists it and exits with an error. Afterward, select a new commit to review its diff.
 
 ## Install
 
