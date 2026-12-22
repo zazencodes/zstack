@@ -50,7 +50,7 @@ What happens next:
 | --- | --- |
 | [Koyomi](https://github.com/zazencodes/koyomi) | Schedule jobs on the machine that should run them. |
 | [precise//en](https://github.com/zazencodes/precise-en) | Learn a more precise word from something I wrote in a prompt. |
-| [Swipe List](https://github.com/zazencodes/swipe-list) | Save design references and find them again through my agent. |
+| [Swipe List](https://github.com/zazencodes/swipe-list) | Save design references and complete webpage captures, then find them again through my agent. |
 | [Motion Studio](https://github.com/zazencodes/motion-studio) | Make 3D system films and narrated explainers for my videos. |
 
 ## Skills

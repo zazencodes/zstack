@@ -2,7 +2,7 @@
 
 ## What you get
 
-Schedule a command on the machine that has the tools and files it needs. Koyomi keeps a log of each run. In [Swipe List](swipe-list.md), Koyomi starts the ingestion worker on the Mac with the signed-in browser. The worker picks up saved references while you’re doing something else.
+Schedule a command on the machine that has the tools and files it needs. Koyomi keeps a log of each run. In [Swipe List](swipe-list.md), Koyomi starts the ingestion worker on the Mac with its own agent-browser profile. The worker picks up saved references while you’re doing something else.
 
 ## Requirements
 

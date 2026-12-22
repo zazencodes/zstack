@@ -207,7 +207,7 @@ status = "available"
 platforms = ["macos", "linux"]
 pitch = "Save design inspiration from your phone or Mac; your agent searches it whenever it designs something."
 say_yes_if = "You screenshot or bookmark things you like and never find them again."
-needs = ["A Linux server, a domain, Tailscale and a Neon account", "A Mac with Codex, Chrome, FFmpeg and Node.js 24 or later for the worker"]
+needs = ["A Linux server, a domain, Tailscale and a Neon account", "A Mac with Codex, agent-browser, FFmpeg and Node.js 24 or later for the worker"]
 requires = ["koyomi"]
 guide = "extensions/swipe-list.md"
 

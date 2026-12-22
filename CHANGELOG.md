@@ -14,6 +14,7 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 ### Changed
 
 - aicommit now exits with an error and lists the files if anything in the working tree changes during a run.
+- The [Swipe List](extensions/swipe-list.md) guide covers anonymous fetching with agent-browser, browsing by colour, full page captures and starting the worker as soon as you save something on your Mac.
 - The README and setup menu group Agent Plane, Snippets, aicmd, aicommit and Neovim Notebooks under Developer tools.
 - Renamed the `gemini-web-research` skill to [`gemini-research-swarm`](https://github.com/zazencodes/skills/tree/main/skills/gemini-research-swarm). It now runs as an Antigravity swarm in tmux and needs the Antigravity CLI and Agent Plane.
 
