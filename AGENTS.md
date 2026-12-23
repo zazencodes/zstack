@@ -7,6 +7,12 @@
 - Other repositories are read-only from here. Bundled tools live under `tools/`. External skills and extensions change in their own repositories.
 - Do not commit, push or tag unless the user asks.
 
+## Public extensions
+
+This is the public hub at `zazencodes/zstack`. Link only to public repositories. Record Mode, Facecam and Recording Guard share `zazencodes/zc-apps` and each has its own path. Livestream lives in `zazencodes/livestream`. Keep install details in the upstream projects.
+
+Suggest useful additions to Alex and wait for his explicit approval before publishing. Once the upstream project is public, verify its installation instructions and update the catalog, README and guide together. A request to add something to ZC apps alone gives no approval to list or publish it here.
+
 ## Layout
 
 - `README.md`: the page people land on, with the install prompt, the integration diagram and the extension and skill tables.

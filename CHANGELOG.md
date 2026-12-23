@@ -9,6 +9,8 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 - Linked Alex’s dotfiles in the README as a reference for his terminal and editor setup.
 
 - Added [aicmd](extensions/aicmd.md) as an optional extension for turning plain English into shell commands.
+- Added a Video recording group with [Record Mode](extensions/record-mode.md), [Facecam](extensions/facecam.md) and [Recording Guard](extensions/recording-guard.md).
+- Added [Livestream](extensions/livestream.md), an OBS setup for streaming to Twitch, YouTube and X at once.
 - Added [Neovim Notebooks](extensions/neovim-notebooks.md) for editing and running Jupyter notebooks in the terminal.
 
 ### Changed

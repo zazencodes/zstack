@@ -44,6 +44,20 @@ What happens next:
 | [aicommit](tools/aicommit) | Have Codex stage, commit and push my changes, then review each diff in the terminal. |
 | [Neovim Notebooks](https://github.com/zazencodes/neovim-notebooks) | Edit Jupyter cells with my Neovim config and run them in the terminal. |
 
+### Video recording
+
+| Extension | What I use it for |
+| --- | --- |
+| [Record Mode](https://github.com/zazencodes/zc-apps#record-mode) | Switch my display and open my usual pages before I record. |
+| [Facecam](https://github.com/zazencodes/zc-apps#facecam) | Show a plain front-facing camera window. The see-through camera in my YouTube videos comes from OBS, below. |
+| [Recording Guard](https://github.com/zazencodes/zc-apps#recording-guard) | Stop macOS from ending my recordings when the disk is getting full. |
+
+### Live streaming
+
+| Extension | What I use it for |
+| --- | --- |
+| [Livestream](https://github.com/zazencodes/livestream) | Stream from OBS to Twitch, YouTube and X at once, with my see-through camera and private chat on my desktop. |
+
 ### Other extensions
 
 | Extension | What I use it for |

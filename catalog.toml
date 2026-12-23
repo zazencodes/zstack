@@ -222,3 +222,58 @@ say_yes_if = "You want to show how a system, a tool or a story works in a short 
 needs = ["Homebrew", "Node.js 22 or later", "uv", "About 2 GB of free disk for its browser, packages and voice models"]
 requires = []
 guide = "extensions/motion-studio.md"
+
+[[extensions]]
+id = "record-mode"
+name = "Record Mode"
+repo = "zazencodes/zc-apps"
+path = "record-mode"
+status = "available"
+category = "Video recording"
+platforms = ["macos"]
+pitch = "Switch your Mac into a recording setup from the menu bar: a display mode that suits video and the pages you show."
+say_yes_if = "You record your screen and set up the same things every time."
+needs = ["macOS 14 or later", "Xcode Command Line Tools"]
+requires = []
+guide = "extensions/record-mode.md"
+
+[[extensions]]
+id = "facecam"
+name = "Facecam"
+repo = "zazencodes/zc-apps"
+path = "facecam"
+status = "available"
+category = "Video recording"
+platforms = ["macos"]
+pitch = "A plain front-facing camera window you can put anywhere on screen while you record."
+say_yes_if = "You want your face in the corner of a screen recording."
+needs = ["macOS 14 or later", "Xcode Command Line Tools", "A camera with a 1080p mode"]
+requires = []
+guide = "extensions/facecam.md"
+
+[[extensions]]
+id = "recording-guard"
+name = "Recording Guard"
+repo = "zazencodes/zc-apps"
+path = "recording-guard"
+status = "available"
+category = "Video recording"
+platforms = ["macos"]
+pitch = "Keeps macOS from ending your screen recordings when the disk is getting full, and shows a banner if it does."
+say_yes_if = "You make long recordings and your disk runs close to full."
+needs = ["macOS 14 or later", "Xcode Command Line Tools"]
+requires = []
+guide = "extensions/recording-guard.md"
+
+[[extensions]]
+id = "livestream"
+name = "Livestream"
+repo = "zazencodes/livestream"
+status = "available"
+category = "Live streaming"
+platforms = ["macos"]
+pitch = "Stream to Twitch, YouTube and X at once from OBS, with a see-through camera, private chat on your desktop and a go-live checklist your agent runs."
+say_yes_if = "You stream live, or want the see-through camera effect in OBS."
+needs = ["OBS", "For streaming: a Linux server with Docker, a private network such as Tailscale, Google Chrome and Social Stream Ninja", "A paid X plan to stream to X"]
+requires = []
+guide = "extensions/livestream.md"
