@@ -37,6 +37,14 @@ starter = true
 needs = []
 
 [[skills]]
+id = "spec-writing"
+repo = "zazencodes/skills"
+path = "skills/spec-writing"
+pitch = "Keeps specs in the repo during a build, then moves them to the pull request."
+starter = false
+needs = ["GitHub CLI"]
+
+[[skills]]
 id = "ascii-viz"
 repo = "zazencodes/skills"
 path = "skills/ascii-viz"

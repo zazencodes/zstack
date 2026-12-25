@@ -12,6 +12,7 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 - Added a Video recording group with [Record Mode](extensions/record-mode.md), [Facecam](extensions/facecam.md) and [Recording Guard](extensions/recording-guard.md).
 - Added [Livestream](extensions/livestream.md), an OBS setup for streaming to Twitch, YouTube and X at once.
 - Added [Neovim Notebooks](extensions/neovim-notebooks.md) for editing and running Jupyter notebooks in the terminal.
+- Added the [`spec-writing`](https://github.com/zazencodes/skills/tree/main/skills/spec-writing) skill for keeping specs in the repo during a build and moving them to the pull request.
 
 ### Changed
 

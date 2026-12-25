@@ -89,6 +89,7 @@ From a terminal, run `npx skills@latest add zazencodes/skills --skill tldr`, sub
 | [`init-agents-md`](https://github.com/zazencodes/skills/tree/main/skills/init-agents-md) | Writes a lean, repo-specific `AGENTS.md` and links `CLAUDE.md` to it. |
 | [`japanese-only`](https://github.com/zazencodes/skills/tree/main/skills/japanese-only) | Keeps replies in Japanese until you turn it off. |
 | [`random-number-generator`](https://github.com/zazencodes/skills/tree/main/skills/random-number-generator) | Generates random numbers, picks, shuffles, samples and secure tokens. |
+| [`spec-writing`](https://github.com/zazencodes/skills/tree/main/skills/spec-writing) | Keeps specs in the repo during a build, then moves them to the pull request. |
 | [`tavily-text`](https://github.com/zazencodes/skills/tree/main/skills/tavily-text) | Sets headlines in letters that alternate between a pixel font and a serif italic. |
 | [`terminal-explainer`](https://github.com/zazencodes/skills/tree/main/skills/terminal-explainer) | Opens illustrated terminal walkthroughs of a change and returns your review feedback. |
 | [`tldr`](https://github.com/zazencodes/skills/tree/main/skills/tldr) | Summarizes replies in a few clear bullets. |
