@@ -48,7 +48,7 @@ What happens next:
 
 | Extension | What I use it for |
 | --- | --- |
-| [Record Mode](https://github.com/zazencodes/zc-apps#record-mode) | Switch my display and open my usual pages before I record. |
+| [Record Mode](https://github.com/zazencodes/zc-apps#record-mode) | Switch my display and open my usual apps and pages before I record. |
 | [Facecam](https://github.com/zazencodes/zc-apps#facecam) | Show a plain front-facing camera window. The see-through camera in my YouTube videos comes from OBS, below. |
 | [Recording Guard](https://github.com/zazencodes/zc-apps#recording-guard) | Stop macOS from ending my recordings when the disk is getting full. |
 

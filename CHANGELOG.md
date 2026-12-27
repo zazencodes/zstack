@@ -17,6 +17,7 @@ All notable changes to zstack are documented here. The format follows [Keep a Ch
 
 ### Changed
 
+- Updated the [Record Mode](extensions/record-mode.md) guide to show how to start apps alongside your recording display mode and pages.
 - aicommit now exits with an error and lists the files if anything in the working tree changes during a run.
 - The [Swipe List](extensions/swipe-list.md) guide covers anonymous fetching with agent-browser, browsing by colour, full page captures and starting the worker as soon as you save something on your Mac.
 - The README and setup menu group Agent Plane, Snippets, aicmd, aicommit and Neovim Notebooks under Developer tools.
