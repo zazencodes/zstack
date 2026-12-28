@@ -88,6 +88,7 @@ From a terminal, run `npx skills@latest add zazencodes/skills --skill tldr`, sub
 | [`humanizer-tryhard`](https://github.com/zazencodes/skills/tree/main/skills/humanizer-tryhard) | Revises prose in repeated editorial passes until it stops sounding generated. |
 | [`init-agents-md`](https://github.com/zazencodes/skills/tree/main/skills/init-agents-md) | Writes a lean, repo-specific `AGENTS.md` and links `CLAUDE.md` to it. |
 | [`japanese-only`](https://github.com/zazencodes/skills/tree/main/skills/japanese-only) | Keeps replies in Japanese until you turn it off. |
+| [`job-interview-prep`](https://github.com/zazencodes/skills/tree/main/skills/job-interview-prep) | Helps you assess a job opening, prepare for interviews, practice and debrief. |
 | [`random-number-generator`](https://github.com/zazencodes/skills/tree/main/skills/random-number-generator) | Generates random numbers, picks, shuffles, samples and secure tokens. |
 | [`spec-writing`](https://github.com/zazencodes/skills/tree/main/skills/spec-writing) | Keeps specs in the repo during a build, then moves them to the pull request. |
 | [`tavily-text`](https://github.com/zazencodes/skills/tree/main/skills/tavily-text) | Sets headlines in letters that alternate between a pixel font and a serif italic. |

@@ -116,6 +116,14 @@ pitch = "Keeps replies in Japanese until you turn it off."
 starter = false
 needs = []
 
+[[skills]]
+id = "job-interview-prep"
+repo = "zazencodes/skills"
+path = "skills/job-interview-prep"
+pitch = "Helps you assess a job opening, prepare for interviews, practice and debrief."
+starter = false
+needs = []
+
 # ── Extensions ───────────────────────────────────────────────────────────────
 
 [[extensions]]
